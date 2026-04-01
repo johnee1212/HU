@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hardgainer University — Starter Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #1F2A44;
+    --navy-deep: #141C2E;
+    --green: #6B8F71;
+    --green-light: #8FAE94;
+    --green-pale: #D4E4D6;
+    --offwhite: #F7F6F4;
+    --warm-gray: #E8E7E3;
+    --text-dark: #30343B;
+    --text-mid: rgba(48,52,59,0.75);
+    --text-muted: rgba(48,52,59,0.45);
+    --display: 'Montserrat', sans-serif;
+    --sans: 'Inter', sans-serif;
+  }
+
+  body {
+    background: #E8E7E3;
+    font-family: var(--sans);
+    padding: 40px 20px;
+    color: var(--text-dark);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .guide {
+    max-width: 720px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .page {
+    background: var(--offwhite);
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* ── PAGE 1 ── */
+  .p1-hero {
+    background: var(--navy);
+    padding: 28px 48px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .p1-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+  .p1-label {
+    font-family: var(--display);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    color: var(--green-light);
+    text-transform: uppercase;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 36px;
+  }
+  .p1-headline {
+    position: relative;
+    z-index: 1;
+    padding-bottom: 44px;
+  }
+  .p1-headline h1 {
+    font-family: var(--display);
+    font-size: 58px;
+    line-height: 1.03;
+    letter-spacing: -0.5px;
+    text-transform: uppercase;
+    color: #fff;
+    font-weight: 700;
+  }
+  .p1-headline h1 .accent {
+    color: var(--green);
+  }
+  .p1-tagline {
+    background: rgba(107,143,113,0.18);
+    border-left: 3px solid var(--green);
+    padding: 14px 48px;
+    font-family: var(--display);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--green-pale);
+  }
+
+  .p1-body {
+    padding: 48px 48px 0;
+    background: var(--offwhite);
+  }
+  .p1-body > p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--text-mid);
+    max-width: 540px;
+    margin-bottom: 32px;
+  }
+
+  .pullquote {
+    border-left: 3px solid var(--green);
+    padding: 18px 22px;
+    background: #EEEDEA;
+    margin-bottom: 32px;
+  }
+  .pullquote p {
+    font-family: var(--sans);
+    font-size: 14px;
+    font-style: italic;
+    line-height: 1.75;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+  }
+  .pullquote span {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+  }
+
+  .bold-statement {
+    margin-bottom: 48px;
+  }
+  .bold-statement h2 {
+    font-family: var(--display);
+    font-size: 26px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: -0.3px;
+    color: var(--text-dark);
+    margin-bottom: 12px;
+  }
+  .bold-statement p {
+    font-size: 13.5px;
+    color: var(--text-mid);
+    line-height: 1.75;
+    max-width: 520px;
+  }
+
+  .type-cards-label {
+    background: var(--offwhite);
+    padding: 0 48px 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .type-cards-eyebrow {
+    font-family: var(--display);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .type-cards-label::before {
+    content: '';
+    display: block;
+    width: 28px;
+    height: 1px;
+    background: var(--green);
+    flex-shrink: 0;
+  }
+  .type-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .type-card {
+    background: var(--navy);
+    padding: 36px 28px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .type-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+  .type-card + .type-card { border-left: 1px solid rgba(255,255,255,0.06); }
+  .type-card-top {
+    height: 3px;
+    background: var(--green);
+    position: absolute;
+    top: 0; left: 0; right: 0;
+  }
+  .type-card-num {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    color: var(--green-light);
+    text-transform: uppercase;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 10px;
+    display: block;
+    font-family: var(--display);
+  }
+  .type-card h3 {
+    font-family: var(--display);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #fff;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 14px;
+  }
+  .type-card-rule {
+    height: 1px;
+    background: rgba(255,255,255,0.08);
+    margin-bottom: 18px;
+    position: relative;
+    z-index: 1;
+  }
+  .type-card p {
+    font-size: 12px;
+    line-height: 1.75;
+    color: rgba(255,255,255,0.65);
+    position: relative;
+    z-index: 1;
+    margin-bottom: 16px;
+  }
+  .type-card blockquote {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-style: italic;
+    color: var(--green-light);
+    line-height: 1.65;
+    position: relative;
+    z-index: 1;
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+
+  /* ── PAGE 2 ── */
+  .p2-header {
+    background: var(--navy);
+    padding: 18px 48px;
+  }
+  .p2-header span {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    color: var(--green-light);
+    text-transform: uppercase;
+    font-family: var(--display);
+  }
+  .p2-top {
+    padding: 52px 48px 48px;
+    background: var(--offwhite);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+  .p2-headline h2 {
+    font-family: var(--display);
+    font-size: 36px;
+    line-height: 1.08;
+    letter-spacing: -0.3px;
+    text-transform: uppercase;
+    color: var(--text-dark);
+    font-weight: 700;
+    margin-bottom: 22px;
+  }
+  .p2-headline h2 .accent { color: var(--green); }
+  .p2-headline p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: var(--text-mid);
+  }
+  .callout {
+    background: var(--navy);
+    border: none;
+    border-left: 3px solid var(--green);
+    padding: 28px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  .callout::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+  .callout-label {
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--green-light);
+    margin-bottom: 14px;
+    display: block;
+    font-family: var(--display);
+    position: relative;
+    z-index: 1;
+  }
+  .callout p {
+    font-size: 12.5px;
+    line-height: 1.85;
+    color: rgba(255,255,255,0.85);
+    position: relative;
+    z-index: 1;
+  }
+  .callout strong { color: #fff; font-weight: 700; }
+
+  .pillars {
+    background: var(--navy);
+    padding: 40px 48px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .pillars::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .pillar { position: relative; z-index: 1; padding: 0 28px 0 0; }
+  .pillar + .pillar { padding: 0 0 0 28px; border-left: 1px solid rgba(255,255,255,0.10); }
+  .pillar-top { height: 2px; background: var(--green); width: 28px; margin-bottom: 16px; }
+  .pillar-num {
+    font-size: 9px; font-weight: 600; letter-spacing: 0.15em; color: var(--green-light);
+    text-transform: uppercase; display: block; margin-bottom: 7px; font-family: var(--display);
+  }
+  .pillar h4 {
+    font-family: var(--display); font-size: 11px; font-weight: 700;
+    letter-spacing: 0.14em; text-transform: uppercase; color: #fff; margin-bottom: 12px;
+  }
+  .pillar p { font-size: 11px; line-height: 1.75; color: rgba(255,255,255,0.68); }
+
+  .wpr {
+    background: #141C2E;
+    border-left: 4px solid var(--green);
+    padding: 20px 48px;
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+  }
+  .wpr-label {
+    font-size: 9px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--green-light); white-space: nowrap; padding-top: 3px; flex-shrink: 0; min-width: 130px;
+    font-family: var(--display);
+  }
+  .wpr p { font-size: 13.5px; line-height: 1.8; color: rgba(255,255,255,0.6); }
+
+  .p2-bottom { display: grid; grid-template-columns: 1fr 1fr; }
+  .p2-bottom-left {
+    background: var(--navy); padding: 40px 48px;
+    position: relative; overflow: hidden;
+  }
+  .p2-bottom-left::before {
+    content: ''; position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .p2-bottom-left-inner { position: relative; z-index: 1; }
+  .p2-bottom-right { background: var(--offwhite); padding: 40px 48px; border-left: 1px solid var(--warm-gray); }
+
+  .eyebrow {
+    font-size: 8px; font-weight: 600; letter-spacing: 0.22em;
+    text-transform: uppercase; margin-bottom: 14px; display: block;
+    font-family: var(--display);
+  }
+  .p2-bottom-left .eyebrow { color: var(--green-light); }
+  .p2-bottom-right .eyebrow { color: var(--text-muted); }
+
+  .p2-bottom-left h3 {
+    font-family: var(--display); font-size: 20px; color: #fff;
+    font-weight: 700; text-transform: uppercase; letter-spacing: -0.2px; margin-bottom: 14px; line-height: 1.2;
+  }
+  .p2-bottom-left .rule { height: 1px; background: var(--green); width: 32px; margin-bottom: 16px; }
+  .p2-bottom-left p { font-size: 12px; line-height: 1.85; color: rgba(255,255,255,0.65); }
+
+  .p2-bottom-right h3 {
+    font-family: var(--display); font-size: 18px; color: var(--text-dark);
+    font-weight: 700; text-transform: uppercase; letter-spacing: -0.2px; margin-bottom: 14px; line-height: 1.2;
+  }
+  .p2-bottom-right .rule { height: 1px; background: var(--green); width: 32px; margin-bottom: 16px; }
+  .p2-bottom-right p {
+    font-size: 12px; line-height: 1.85; color: var(--text-mid);
+    font-style: italic; margin-bottom: 12px;
+  }
+  .p2-bottom-right cite {
+    font-size: 10px; font-style: normal; font-weight: 500;
+    letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted);
+  }
+
+  /* ── PAGE 3 ── */
+  .p3-header {
+    background: var(--navy); padding: 18px 48px;
+  }
+  .p3-header span {
+    font-size: 9px; font-weight: 600; letter-spacing: 0.22em;
+    color: var(--green-light); text-transform: uppercase; font-family: var(--display);
+  }
+  .p3-top { padding: 56px 48px 48px; background: var(--offwhite); }
+  .p3-eyebrow {
+    font-size: 9px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--green); display: block; margin-bottom: 22px; font-family: var(--display);
+  }
+  .p3-top h2 {
+    font-family: var(--display); font-size: 36px; line-height: 1.08;
+    letter-spacing: -0.3px; text-transform: uppercase;
+    color: var(--text-dark); font-weight: 700; margin-bottom: 40px;
+  }
+  .p3-top h2 .accent { color: var(--green); }
+  .p3-rule { height: 1px; background: var(--warm-gray); margin-bottom: 36px; }
+
+  .checklist { display: flex; flex-direction: column; gap: 26px; }
+  .check-item { display: flex; align-items: flex-start; gap: 16px; }
+  .check-icon {
+    width: 22px; height: 22px; border-radius: 50%; background: var(--green);
+    flex-shrink: 0; margin-top: 2px; display: flex; align-items: center; justify-content: center;
+  }
+  .check-icon svg { width: 11px; height: 11px; }
+  .check-item p { font-size: 13.5px; line-height: 1.7; color: var(--text-mid); }
+
+  .p3-bridge {
+    margin-top: 32px;
+    padding: 28px 32px;
+    background: #EEEDEA;
+    border-left: 3px solid var(--green);
+    margin-bottom: 0;
+  }
+  .p3-bridge p {
+    font-size: 12.5px;
+    line-height: 1.8;
+    color: var(--text-mid);
+  }
+  .blueprint {
+    background: var(--navy); position: relative; overflow: hidden; padding: 52px 48px 44px;
+  }
+  .blueprint::before {
+    content: ''; position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+  .blueprint-top-bar { position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--green); }
+  .blueprint-inner { position: relative; z-index: 1; }
+  .blueprint .eyebrow { color: var(--green-light); margin-bottom: 18px; }
+  .blueprint h2 {
+    font-family: var(--display); font-size: 38px; line-height: 1.05;
+    letter-spacing: 0px; text-transform: uppercase;
+    color: #fff; font-weight: 700; margin-bottom: 8px;
+  }
+  .blueprint-sub {
+    font-size: 12px; color: rgba(255,255,255,0.58); letter-spacing: 0.05em;
+    margin-bottom: 36px; font-weight: 400;
+  }
+  .type-cards-note {
+    background: var(--navy);
+    padding: 14px 48px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .type-cards-note::before {
+    content: '';
+    display: block;
+    width: 20px;
+    height: 1px;
+    background: var(--green);
+    flex-shrink: 0;
+  }
+  .type-cards-note span {
+    font-family: var(--sans);
+    font-size: 11px;
+    color: rgba(255,255,255,0.4);
+    font-style: italic;
+    line-height: 1.6;
+  }
+
+  .blueprint-layout {
+    display: grid;
+    grid-template-columns: 1fr 200px;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 32px;
+  }
+  .blueprint-book {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    align-self: start;
+    width: 200px;
+  }
+  .book-cover {
+    width: 180px;
+    height: 240px;
+    background: #141C2E;
+    border: 1px solid rgba(255,255,255,0.12);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    position: relative;
+    overflow: hidden;
+  }
+  .book-cover::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+    background-size: 18px 18px;
+  }
+  .book-cover-top { position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--green); }
+  .book-cover-inner { position: relative; z-index: 1; text-align: center; padding: 0 16px; }
+  .book-cover-inner span {
+    display: block;
+    font-family: var(--display);
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--green-light);
+    margin-bottom: 10px;
+  }
+  .book-cover-inner p {
+    font-family: var(--display);
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #fff;
+    line-height: 1.2;
+  }
+  .book-cover-rule { width: 24px; height: 1px; background: var(--green); margin: 10px auto 0; position: relative; z-index: 1; }
+  .book-placeholder-label {
+    font-family: var(--display);
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.2);
+  }
+
+
+  .blueprint-rule { height: 1px; background: rgba(255,255,255,0.1); margin-bottom: 32px; }
+  .blueprint-content { min-width: 0; }
+  .features {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 28px; margin-bottom: 40px;
+  }
+  .feature { display: flex; align-items: flex-start; gap: 10px; font-size: 11.5px; line-height: 1.65; color: rgba(255,255,255,0.82); }
+  .feature-dash { color: var(--green); font-weight: 600; flex-shrink: 0; margin-top: 1px; }
+
+  .cta-row {
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding-top: 32px; display: flex; align-items: center; gap: 24px;
+  }
+  .cta-btn {
+    background: var(--green); color: #fff; font-family: var(--display);
+    font-size: 10px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase;
+    padding: 15px 28px; border: none; cursor: pointer; transition: background 0.15s; border-radius: 4px;
+  }
+  .cta-btn:hover { background: var(--green-light); }
+  .cta-price { display: flex; flex-direction: column; }
+  .cta-price strong {
+    font-size: 30px; font-family: var(--display); color: #fff; font-weight: 700; line-height: 1;
+  }
+  .cta-price span { font-size: 10px; color: rgba(255,255,255,0.55); letter-spacing: 0.08em; margin-top: 4px; font-family: var(--sans); }
+  .blueprint-footer {
+    margin-top: 32px; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 16px;
+    font-size: 10px; color: rgba(255,255,255,0.22); letter-spacing: 0.05em;
+  }
+
+  /* ── MOBILE RESPONSIVE ── */
+  @media (max-width: 640px) {
+
+    body { padding: 0; }
+
+    .guide { gap: 2px; }
+
+    /* ── PAGE 1 HERO ── */
+    .p1-hero { padding: 24px 24px 0; }
+    .p1-label { margin-bottom: 24px; font-size: 8px; }
+    .p1-headline { padding-bottom: 28px; }
+    .p1-headline h1 { font-size: 36px; line-height: 1.05; }
+    .p1-tagline { padding: 12px 24px; font-size: 9px; }
+
+    /* ── PAGE 1 BODY ── */
+    .p1-body { padding: 32px 24px 0; }
+    .p1-body > p { font-size: 13px; margin-bottom: 24px; max-width: 100%; }
+    .pullquote { padding: 14px 16px; margin-bottom: 24px; }
+    .pullquote p { font-size: 13px; }
+    .bold-statement { margin-bottom: 32px; }
+    .bold-statement h2 { font-size: 20px; }
+    .bold-statement p { font-size: 13px; max-width: 100%; }
+
+    /* ── TYPE CARDS: stack vertically ── */
+    .type-cards-label { padding: 0 24px 14px; }
+    .type-cards { grid-template-columns: 1fr; }
+    .type-card { padding: 28px 24px 24px; }
+    .type-card + .type-card { border-left: none; border-top: 1px solid rgba(255,255,255,0.06); }
+    .type-cards-note { padding: 12px 24px; }
+
+    /* ── PAGE 2 HEADER ── */
+    .p2-header { padding: 14px 24px; }
+
+    /* ── PAGE 2 TOP: stack vertically, NEAT below headline ── */
+    .p2-top {
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding: 32px 24px 24px;
+    }
+    .p2-headline h2 { font-size: 26px; line-height: 1.1; margin-bottom: 16px; }
+    .p2-headline p { font-size: 12.5px; }
+    .callout { padding: 22px 18px; }
+    .callout-label { font-size: 7.5px; }
+    .callout p { font-size: 12px; }
+
+    /* ── 4 PILLARS: 2-col on mobile (readable), single col on very small ── */
+    .pillars {
+      grid-template-columns: 1fr 1fr;
+      padding: 28px 24px;
+      gap: 0;
+    }
+    .pillar { padding: 0 16px 24px 0; }
+    .pillar + .pillar { padding: 0 0 24px 16px; }
+    .pillar:nth-child(3) { padding-top: 24px; border-left: none; border-top: 1px solid rgba(255,255,255,0.10); padding-right: 16px; padding-bottom: 0; }
+    .pillar:nth-child(4) { padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.10); padding-left: 16px; padding-bottom: 0; }
+    .pillar p { font-size: 11px; }
+
+    /* ── WEAKEST PILLAR RULE: stack label above text ── */
+    .wpr {
+      flex-direction: column;
+      gap: 8px;
+      padding: 18px 24px;
+    }
+    .wpr-label { min-width: unset; white-space: normal; padding-top: 0; }
+    .wpr p { font-size: 12.5px; }
+
+    /* ── PAGE 2 BOTTOM: stack panels ── */
+    .p2-bottom { grid-template-columns: 1fr; }
+    .p2-bottom-left { padding: 28px 24px; }
+    .p2-bottom-right { padding: 28px 24px; border-left: none; border-top: 1px solid var(--warm-gray); }
+    .p2-bottom-left h3 { font-size: 18px; }
+    .p2-bottom-right h3 { font-size: 16px; }
+    .p2-bottom-left p { font-size: 12px; }
+    .p2-bottom-right p { font-size: 12px; }
+
+    /* ── PAGE 3 HEADER ── */
+    .p3-header { padding: 14px 24px; }
+
+    /* ── PAGE 3 TOP ── */
+    .p3-top { padding: 36px 24px 32px; }
+    .p3-eyebrow { font-size: 8px; margin-bottom: 16px; }
+    .p3-top h2 { font-size: 26px; line-height: 1.1; margin-bottom: 28px; }
+    .checklist { gap: 20px; }
+    .check-item p { font-size: 13px; }
+    .p3-bridge { padding: 20px 20px; margin-top: 24px; }
+    .p3-bridge p { font-size: 12px; }
+
+    /* ── BLUEPRINT CARD ── */
+    .blueprint { padding: 32px 24px 32px; }
+
+    /* book cover moves above title on mobile */
+    .blueprint-layout {
+      grid-template-columns: 1fr;
+      gap: 0;
+      margin-bottom: 24px;
+    }
+    .blueprint-book {
+      order: -1;
+      width: 100%;
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+    .book-cover {
+      width: 100px;
+      height: 132px;
+      flex-shrink: 0;
+    }
+    .book-cover-inner span { font-size: 6px; margin-bottom: 6px; }
+    .book-cover-inner p { font-size: 9px; }
+    .book-placeholder-label { font-size: 7px; margin-top: 4px; }
+
+    /* book cover right side: stacked text summary */
+    .blueprint-book::after {
+      content: 'The complete hardgainer system. 16 modules. 130+ pages.';
+      font-family: var(--sans);
+      font-size: 11px;
+      color: rgba(255,255,255,0.45);
+      line-height: 1.6;
+      font-style: italic;
+      align-self: center;
+    }
+
+    .blueprint h2 { font-size: 30px; margin-bottom: 6px; }
+    .blueprint-sub { font-size: 11px; margin-bottom: 24px; }
+    .blueprint-rule { margin-bottom: 20px; }
+
+    /* features: single column on mobile */
+    .features {
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .feature { font-size: 12px; }
+
+    /* CTA: button full width, price below */
+    .cta-row {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+      padding-top: 24px;
+    }
+    .cta-btn {
+      width: 100%;
+      text-align: center;
+      padding: 16px 24px;
+      font-size: 10px;
+    }
+    .cta-price strong { font-size: 26px; }
+    .blueprint-footer { margin-top: 24px; font-size: 9px; }
+  }
+
+  /* very small screens */
+  @media (max-width: 380px) {
+    .p1-headline h1 { font-size: 30px; }
+    .p2-headline h2 { font-size: 22px; }
+    .p3-top h2 { font-size: 22px; }
+    .pillars { grid-template-columns: 1fr; }
+    .pillar:nth-child(3) { border-left: none; border-top: 1px solid rgba(255,255,255,0.10); padding-right: 0; }
+    .pillar:nth-child(4) { padding-left: 0; }
+    .pillar + .pillar { padding-left: 0; border-left: none; border-top: 1px solid rgba(255,255,255,0.10); padding-top: 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="guide">
+
+  <!-- PAGE 1 -->
+  <div class="page">
+    <div class="p1-hero">
+      <div class="p1-label">Welcome &nbsp;·&nbsp; Starter Guide &nbsp;·&nbsp; 01 / 03</div>
+      <div class="p1-headline">
+        <h1>You train.<br>You eat.<br><span class="accent">Nothing changes.</span></h1>
+      </div>
+      <div class="p1-tagline">The guy next to you grows on any program. You don't. That's not effort — it's biology.</div>
+    </div>
+    <div class="p1-body">
+      <p>You've tracked your calories. You've hit every session. You've tried the programs, the shakes, the "just eat more" advice. And after months — maybe years — of doing everything right, you still look basically the same. The guy next to you grows on whatever program he finds online. You follow the plan to the letter and barely move the scale. At some point you stop wondering if the plan is wrong and start wondering if you are.</p>
+      <div class="pullquote">
+        <p>"I've been training for 14 months. I went from 150lbs to 157lbs. I'm eating 3,500 calories a day. I genuinely don't understand what I'm missing — it feels like my body has a ceiling I can't break through."</p>
+        <span>— Hardgainer University subscriber</span>
+      </div>
+      <div class="bold-statement">
+        <h2>Nothing is wrong with you.</h2>
+        <p>A hardgainer isn't someone who can't build muscle. It's someone whose baseline energy expenditure, appetite response, and recovery rate sit at the difficult end of normal human variation. The physiology is real. The label just makes it navigable — and the right system makes it solvable.</p>
+      </div>
+    </div>
+    <div class="type-cards-label">
+      <span class="type-cards-eyebrow">The three hardgainer types — find yourself</span>
+    </div>
+    <div class="type-cards">
+      <div class="type-card">
+        <div class="type-card-top"></div>
+        <span class="type-card-num">01</span>
+        <h3>Low Appetite</h3>
+        <div class="type-card-rule"></div>
+        <p>Gets full fast. Rarely feels genuinely hungry. Hitting a calorie target feels like a physical challenge, not a choice — which means the surplus required for growth never materialises.</p>
+        <blockquote>"I eat a huge meal and I'm done for four hours. I can't physically fit more in — but everyone tells me I'm just not trying hard enough."</blockquote>
+      </div>
+      <div class="type-card">
+        <div class="type-card-top"></div>
+        <span class="type-card-num">02</span>
+        <h3>High Output</h3>
+        <div class="type-card-rule"></div>
+        <p>Burns through calories via sport, a physical job, or constant movement — without tracking any of it. The surplus disappears before it can do anything. No standard calculator accounts for this.</p>
+        <blockquote>"I'm on my feet all day and I play football twice a week. I eat a lot — I just never gain. I didn't realise that was the reason."</blockquote>
+      </div>
+      <div class="type-card">
+        <div class="type-card-top"></div>
+        <span class="type-card-num">03</span>
+        <h3>Slow Recovery</h3>
+        <div class="type-card-rule"></div>
+        <p>Trains consistently but never feels fully fresh. Always a little sore, a little flat. You're skipping recovery because every program tells you to push through. That's the program's fault, not yours.</p>
+        <blockquote>"I'm always half-beat-up. I push through it because I think that's what you're supposed to do. Turns out it's exactly the wrong move."</blockquote>
+      </div>
+    </div>
+    <div class="type-cards-note">
+      <span>Most hardgainers are a combination of all three. The Blueprint is built for that.</span>
+    </div>
+  </div>
+  <div class="page">
+    <div class="p2-header">
+      <span>The Science &nbsp;·&nbsp; Starter Guide &nbsp;·&nbsp; 02 / 03</span>
+    </div>
+    <div class="p2-top">
+      <div class="p2-headline">
+        <h2>The advice was never <span class="accent">wrong. It was built for someone else.</span></h2>
+        <p>Every program you've tried was designed for a body that recovers fast, eats easily, and responds to a standard calorie surplus. That's not a character flaw in those programs — it's just not your body. For a hardgainer, standard advice doesn't just underperform. It often makes things actively worse: more volume than you can recover from, calorie targets that ignore how much you're actually burning, training frequency that keeps you perpetually beaten up.</p>
+      </div>
+      <div class="callout">
+        <span class="callout-label">The real reason your surplus keeps disappearing</span>
+        <p>Your body burns far more calories than you realise — not just training, but all day. Walking, fidgeting, a physical job, recreational sport. Scientists call this <strong>NEAT</strong> — Non-Exercise Activity Thermogenesis. If you walk 8,000 steps a day and have a physically active job, your NEAT alone could be burning 400–600 calories above what any standard calculator accounts for — enough to erase a textbook surplus completely. You're not eating too little. You're burning too much without realising it. And no standard program accounts for this.</p>
+      </div>
+    </div>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-top"></div>
+        <span class="pillar-num">01</span>
+        <h4>Sleep</h4>
+        <p>For hardgainers who already under-recover, poor sleep doesn't just slow progress — it actively reverses it. Growth hormone peaks during deep sleep. Miss that window consistently and training becomes maintenance at best.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-top"></div>
+        <span class="pillar-num">02</span>
+        <h4>Diet</h4>
+        <p>Not just eating more — eating to your actual output, not a generic TDEE formula. For high-NEAT hardgainers, standard calorie targets can be 500+ calories short before a single rep is lifted.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-top"></div>
+        <span class="pillar-num">03</span>
+        <h4>Frequency</h4>
+        <p>Most programs are built around recovery timelines that don't apply to you. Hitting a muscle before it's recovered doesn't build it faster — it keeps you in a permanent deficit that looks like a plateau.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-top"></div>
+        <span class="pillar-num">04</span>
+        <h4>Recovery</h4>
+        <p>The variable the rest of the industry ignores entirely. For hardgainers, recovery isn't a rest day — it's an active part of the program. Without it, the other three pillars produce nothing.</p>
+      </div>
+    </div>
+    <div class="wpr">
+      <span class="wpr-label">Weakest Pillar Rule</span>
+      <p>Your results are capped by your weakest pillar — not your strongest. You can train perfectly and still not grow if sleep is broken. You can eat enough and still not gain if volume is too high to recover from. All four have to work together. That's what makes hardgainer progress feel random — and what the Blueprint is built to fix.</p>
+    </div>
+    <div class="p2-bottom">
+      <div class="p2-bottom-left">
+        <div class="p2-bottom-left-inner">
+          <span class="eyebrow">About This Guide</span>
+          <h3>Hardgainer<br>University</h3>
+          <div class="rule"></div>
+          <p>The rest of the fitness industry writes for the guys who grow easily. This isn't for them. Everything at Hardgainer University is built for the guys who do the work and don't see it pay off — until they understand how their body actually works.</p>
+        </div>
+      </div>
+      <div class="p2-bottom-right">
+        <span class="eyebrow">Founder Note</span>
+        <h3>Anthony Greco</h3>
+        <div class="rule"></div>
+        <p>"I was stuck at 150lbs for two years. Eating 3,200 calories, training six days a week, following every program I could find. The first week I recalculated my calories around my actual NEAT output, I gained 1.8lbs. I hadn't changed my training at all. That was the moment everything clicked. I went from 150lbs to 179lbs in eleven months — not by training harder, but by finally training for the body I actually have. The Blueprint is everything I figured out, structured so you don't have to spend two years figuring it out yourself."</p>
+        <cite>— Anthony Greco, Founder</cite>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 3 -->
+  <div class="page">
+    <div class="p3-header">
+      <span>Next Steps &nbsp;·&nbsp; Starter Guide &nbsp;·&nbsp; 03 / 03</span>
+    </div>
+    <div class="p3-top">
+      <span class="p3-eyebrow">What you now know</span>
+      <h2>You understand more about your body than most hardgainers ever will. The question is <span class="accent">what you do with it.</span></h2>
+      <div class="p3-rule"></div>
+      <div class="checklist">
+        <div class="check-item">
+          <div class="check-icon">
+            <svg viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polyline points="1.5,5.5 4.5,8.5 9.5,2.5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <p>You know what a hardgainer actually is — biologically, not just as a label — and which of the three types applies to you.</p>
+        </div>
+        <div class="check-item">
+          <div class="check-icon">
+            <svg viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polyline points="1.5,5.5 4.5,8.5 9.5,2.5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <p>You understand why standard advice keeps failing — and why it's a design problem, not a discipline problem.</p>
+        </div>
+        <div class="check-item">
+          <div class="check-icon">
+            <svg viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polyline points="1.5,5.5 4.5,8.5 9.5,2.5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <p>You have the 4-Pillar framework — and you understand why each pillar behaves differently in your body than in everyone else's.</p>
+        </div>
+      </div>
+      <div class="p3-bridge">
+        <p>That framework is the foundation. But a foundation isn't a house. Right now you understand the problem clearly — probably better than you ever have. The Blueprint is what you do with that understanding. It takes every variable specific to your body — your output, your recovery rate, your calorie reality — and gives you the exact system to execute, week by week, for 90 days. Not a program adapted from something else. Built from scratch for the way your body actually works.</p>
+      </div>
+    </div>
+    <div class="blueprint">
+      <div class="blueprint-top-bar"></div>
+      <div class="blueprint-inner">
+        <div class="blueprint-layout">
+          <div class="blueprint-content">
+            <span class="eyebrow">The Complete System</span>
+            <h2>The Hardgainer<br>Blueprint</h2>
+            <p class="blueprint-sub">16 modules &nbsp;·&nbsp; 130+ pages &nbsp;·&nbsp; Every variable calculated for your body, not an average trainee's</p>
+          </div>
+          <div class="blueprint-book">
+            <div class="book-cover">
+              <div class="book-cover-top"></div>
+              <div class="book-cover-inner">
+                <span>Hardgainer University</span>
+                <p>The Hardgainer Blueprint</p>
+                <div class="book-cover-rule"></div>
+              </div>
+            </div>
+            <span class="book-placeholder-label">Cover placeholder</span>
+          </div>
+        </div>
+        <div class="blueprint-rule"></div>
+        <div class="features">
+          <div class="feature"><span class="feature-dash">—</span><span>A 4-day training program built around hardgainer recovery — so you grow instead of just accumulating fatigue</span></div>
+          <div class="feature"><span class="feature-dash">—</span><span>A troubleshooting guide for every plateau hardgainers hit — with specific fixes, not generic advice</span></div>
+          <div class="feature"><span class="feature-dash">—</span><span>A full 90-day execution plan — exactly what to do each week, in order, with nothing left to figure out</span></div>
+          <div class="feature"><span class="feature-dash">—</span><span>Your personal calorie target calculated for your bodyweight and NEAT output — not a formula built for someone else's metabolism</span></div>
+          <div class="feature"><span class="feature-dash">—</span><span>A complete nutrition system — what to eat, when, and how much, built around how a hardgainer's body actually absorbs and uses food</span></div>
+          <div class="feature"><span class="feature-dash">—</span><span>The Hardgainer Execution Bundle — 6 tracking and planning sheets built for the system</span></div>
+        </div>
+        <div class="cta-row">
+          <button class="cta-btn">Get the Blueprint →</button>
+          <div class="cta-price">
+            <strong>$28</strong>
+            <span>One-time · Instant download · No subscription</span>
+          </div>
+        </div>
+        <div class="blueprint-footer">hardgaineruniversity.com/hu_blueprint.html</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
